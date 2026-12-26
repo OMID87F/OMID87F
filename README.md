@@ -13,8 +13,8 @@ Currently learning and building projects around:
 - 🌐 Enterprise Network Lab
 - 🔐 GRE over IPSec (Cisco ↔ MikroTik)
 - ⚖️ Load Balancing + PCC + Failover
-- 🆕️ CCNA Mega Lab
-- 🪪 Security+ Lab (Work in Progress)
+- 📘 CCNA Mega Lab
+- 🛡 Security+ Lab (Work in Progress)
 
 ## Currently Learning
 - 🪟 Windows Server
